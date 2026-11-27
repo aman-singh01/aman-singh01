@@ -3,14 +3,14 @@
 Backend and AI engineer based in Noida, India. I build backend services in Python and Go, and I work on evaluating LLM systems: how to measure whether a model, a RAG pipeline or an agent is actually doing the right thing.
 
 - Previously **AI/LLM Analyst at Innodata** (Dec 2025 – Oct 2026), working on LLM evaluation: function-calling and tool-use review, pairwise response comparison, and rubric-based quality checks
-- Contributing to **[DeepEval](https://github.com/confident-ai/deepeval)**, an open-source LLM evaluation framework
+- Contributing to open-source LLM evaluation and observability tools: **DeepEval**, **Opik**, **promptfoo** and **Langfuse**
 - B.Tech in Computer Science, SRM Institute of Science and Technology (2023)
 - Open to backend and AI engineering roles
 
 ### Projects
 
-**[judgemeter](https://github.com/aman-singh01/judgemeter)** · [PyPI](https://pypi.org/project/judgemeter/)
-Python library for checking whether an LLM judge can be trusted: agreement with human labels (Cohen's kappa with confidence intervals), position bias across answer orderings, and self-consistency across repeated runs. Includes a CLI that can fail CI when judge agreement drops.
+**[judgemeter](https://github.com/aman-singh01/judgemeter)** · [![PyPI](https://img.shields.io/pypi/v/judgemeter)](https://pypi.org/project/judgemeter/)
+Python library for checking whether an LLM judge can be trusted: agreement with human labels (Cohen's kappa with confidence intervals), position bias across answer orderings, and self-consistency across repeated runs. Reads judge results straight from promptfoo and DeepEval, and includes a CLI that can fail CI when judge agreement drops.
 `Python` `Statistics` `LLM evaluation` `CLI` `GitHub Actions`
 
 **[India Flight Status](https://github.com/aman-singh01/india-flight-status)** · [Live demo](https://india-flight-status.onrender.com)
@@ -23,7 +23,10 @@ Missing-persons finder for the 2026 Nepal floods. Typo- and transliteration-tole
 
 ### Open source
 
-- **DeepEval** · [#3804](https://github.com/confident-ai/deepeval/pull/3804): fixed a crash in `FaithfulnessMetric`, `ContextualRelevancyMetric` and `TurnFaithfulnessMetric` when retrieval context contains structured `RetrievedContextData` items (found and reported in [#3803](https://github.com/confident-ai/deepeval/issues/3803))
+- **DeepEval** · [#3804](https://github.com/confident-ai/deepeval/pull/3804): fixed a crash in `FaithfulnessMetric`, `ContextualRelevancyMetric` and `TurnFaithfulnessMetric` when retrieval context contains structured `RetrievedContextData` items (found and reported in [#3803](https://github.com/confident-ai/deepeval/issues/3803)); proposed a position-consistency metric for LLM judges in [#3806](https://github.com/confident-ai/deepeval/issues/3806)
+- **Opik** · [#9841](https://github.com/comet-ml/opik/pull/9841): opt-in anonymization of dictionary keys in the Python SDK, so personal data used as a key is redacted before traces are logged
+- **promptfoo** · [#12638](https://github.com/promptfoo/promptfoo/pull/12638): BLEU, GLEU, METEOR and ROUGE assertions now accept numeric reference values instead of failing
+- **Langfuse** · [#2172](https://github.com/langfuse/langfuse-python/pull/2172): values passed to `get_langchain_prompt()` stay literal, so braces in them no longer turn into LangChain variables and break formatting
 
 ### Tech
 
