@@ -23,10 +23,12 @@ Missing-persons finder for the 2026 Nepal floods. Typo- and transliteration-tole
 
 ### Open source
 
-- **DeepEval** · [#3804](https://github.com/confident-ai/deepeval/pull/3804): fixed a crash in `FaithfulnessMetric`, `ContextualRelevancyMetric` and `TurnFaithfulnessMetric` when retrieval context contains structured `RetrievedContextData` items (found and reported in [#3803](https://github.com/confident-ai/deepeval/issues/3803)); proposed a position-consistency metric for LLM judges in [#3806](https://github.com/confident-ai/deepeval/issues/3806)
+- **DeepEval** · [#3804](https://github.com/confident-ai/deepeval/pull/3804): fixed a crash in `FaithfulnessMetric`, `ContextualRelevancyMetric` and `TurnFaithfulnessMetric` when retrieval context contains structured `RetrievedContextData` items (found and reported in [#3803](https://github.com/confident-ai/deepeval/issues/3803))
+- **DeepEval** · [#3829](https://github.com/confident-ai/deepeval/pull/3829): new community `PositionConsistencyMetric` that checks whether an arena LLM judge picks the same winner when only the contestant order changes, with balanced orderings and repeat runs to separate position bias from judge noise (design reviewed in [#3806](https://github.com/confident-ai/deepeval/issues/3806))
 - **Opik** · [#9841](https://github.com/comet-ml/opik/pull/9841): opt-in anonymization of dictionary keys in the Python SDK, so personal data used as a key is redacted before traces are logged
 - **promptfoo** · [#12638](https://github.com/promptfoo/promptfoo/pull/12638): BLEU, GLEU, METEOR and ROUGE assertions now accept numeric reference values instead of failing
 - **Langfuse** · [#2172](https://github.com/langfuse/langfuse-python/pull/2172): values passed to `get_langchain_prompt()` stay literal, so braces in them no longer turn into LangChain variables and break formatting
+- **lm-evaluation-harness** · [#4675](https://github.com/EleutherAI/lm-evaluation-harness/pull/4675): `exact_match` with `ignore_punctuation` now also strips Unicode punctuation (curly quotes, CJK full stops, en dashes), so non-ASCII answers are scored correctly
 
 ### Tech
 
