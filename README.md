@@ -45,4 +45,4 @@ A free checker that runs in the browser and finds duplicates, impossible values,
 
 ## Contact
 
-[Portfolio](https://aman-singh01.github.io/) | [LinkedIn](https://linkedin.com/in/aman-singh-48247618a) | singhaman232001@gmail.com
+[Portfolio](https://aman-singh01.github.io/) | [LinkedIn](https://linkedin.com/in/aman-singh-48247618a)
