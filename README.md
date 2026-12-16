@@ -2,6 +2,8 @@
 
 **Full stack engineer (Java, Python) | Data analysis | LLM evaluation | Noida, India**
 
+**[Portfolio: case studies, interactive charts and writing](https://aman-singh01.github.io/)**
+
 I build REST APIs and full-stack apps in Java and Python, and I analyse data and test AI systems with the same habits: real data, stated limits and tests. I spent a year auditing LLM outputs at an enterprise account (about 5,000 evaluations), and I like checking whether systems, models and datasets can be trusted, then shipping software that works end to end.
 
 ## Featured projects
@@ -34,4 +36,4 @@ I build REST APIs and full-stack apps in Java and Python, and I analyse data and
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/aman-singh-48247618a) | singhaman232001@gmail.com
+[Portfolio](https://aman-singh01.github.io/) | [LinkedIn](https://linkedin.com/in/aman-singh-48247618a) | singhaman232001@gmail.com
