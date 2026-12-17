@@ -1,6 +1,6 @@
 # Aman Singh Rajpoot
 
-**Data analyst and full-stack engineer. I test whether LLM judges and datasets can be trusted.**
+**Backend and full-stack engineer (Python, FastAPI, Django, PostgreSQL, Node.js, React). I also test whether LLM judges and datasets can be trusted.**
 
 Noida, India · [Portfolio: case studies, interactive charts and writing](https://aman-singh01.github.io/)
 
@@ -27,7 +27,7 @@ A free checker that runs in the browser and finds duplicates, impossible values,
 
 ## Open source
 
-- **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data. A proposed `PositionConsistencyMetric` is open as [#3829](https://github.com/confident-ai/deepeval/pull/3829).
+- **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
 
 ## Also built
 
