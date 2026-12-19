@@ -1,6 +1,6 @@
 # Aman Singh Rajpoot
 
-**Backend and full-stack engineer (Python, FastAPI, Django, PostgreSQL, Node.js, React). I also test whether LLM judges and datasets can be trusted.**
+**Backend and full-stack engineer (Java, Spring Boot, Python, FastAPI, PostgreSQL). I build services that hold up against real data and real attacks, and I test whether LLM judges and datasets can be trusted.**
 
 Noida, India · [Portfolio: case studies, interactive charts and writing](https://aman-singh01.github.io/)
 
@@ -9,6 +9,9 @@ I analyse data, test AI systems and build full-stack software with the same habi
 <p align="center"><img src="https://raw.githubusercontent.com/aman-singh01/judgemeter/main/examples/mt_bench/mtbench_chart.png" alt="GPT-4 agrees with experts about as well as experts agree with each other, yet about one verdict in six changes when the answer order is swapped" width="760"></p>
 
 ## Selected work
+
+### [toolgate](https://github.com/aman-singh01/toolgate) · Java 21, Spring Boot 3 · [latest release](https://github.com/aman-singh01/toolgate/releases/latest)
+A security gateway between an AI agent and its MCP tool servers. It pins every tool's definition when it is approved, and if a server later changes a description to hide an instruction, toolgate hides the tool and blocks every call to it. The agent only ever holds decoy API keys, swapped for the real key on the one tool it belongs to, and a session that has read untrusted input, touched private data and is about to send data out is held for a person to approve. An attack lab in CI replays real incidents: toolgate catches 17 of 19 attacks and adds about 3 ms per call, at about 3,000 calls a second. Spring Security accounts and roles, Spring Data JPA, Flyway, PostgreSQL, Redis for sessions shared across instances, JUnit 5 and Testcontainers.
 
 ### [judgemeter](https://github.com/aman-singh01/judgemeter) · Python library on [PyPI](https://pypi.org/project/judgemeter/)
 Tests whether an LLM judge can be trusted: agreement with humans, position bias and self-consistency. On 3,355 MT-Bench expert votes, GPT-4 agreed with experts about as well as experts agree with each other (kappa 0.48 against 0.47), but 15.8% of its verdicts flipped when the answer order was swapped. On a second dataset, LLMBar, the flip rate was 7.2% for GPT-4 and 28.4% for PaLM 2, so it depends on the judge, the prompt and the data. No dependencies, a command line, a browser version and a GitHub Action.
