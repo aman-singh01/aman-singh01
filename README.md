@@ -35,7 +35,6 @@ A free checker that runs in the browser and finds duplicates, impossible values,
 ## Also built
 
 - **IPO management system** (internship, Bluestock Fintech): sole developer; Django REST, PostgreSQL, role-based access control.
-- **File-storage and booking apps** (internship, Labmentix Edtech): Node.js, Django, MySQL, MongoDB, React.
 - More full-stack, backend and cloud projects (a geofencing alert system in Go and PostGIS, an event-driven AWS compliance project with Terraform) are in private repositories; happy to walk through them.
 
 ## Stack
