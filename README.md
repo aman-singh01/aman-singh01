@@ -28,6 +28,9 @@ A live board of domestic flights over India from public ADS-B data, with route r
 ### [Spreadsheet Data Quality Checker](https://github.com/aman-singh01/spreadsheet-quality-checker) · [live](https://aman-singh01.github.io/spreadsheet-quality-checker/)
 A free checker that runs in the browser and finds duplicates, impossible values, mixed dates and typos in Excel and CSV files, in English and Hindi. Files never leave the computer. Run on four real public datasets, with 38 automated tests.
 
+### [flight-delay-api](https://github.com/aman-singh01/flight-delay-api) · Terraform, Python · [flight-delays-excel](https://github.com/aman-singh01/flight-delays-excel)
+Two companions to the flight-delay analysis. `flight-delay-api` is a serverless API (S3, Lambda, API Gateway, least-privilege IAM) defined in Terraform, with 6 tests and CI that checks the Terraform; it was applied and destroyed against a local moto server and has not been deployed to AWS. `flight-delays-excel` rebuilds the same figures as a workbook of SUMIFS formulas with an origin dropdown, Wilson intervals and a weekday-by-hour heatmap; the totals match the SQL results (327,346 flights, 24.47% late).
+
 ## Open source
 
 - **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
@@ -42,8 +45,8 @@ A free checker that runs in the browser and finds duplicates, impossible values,
 **Languages:** Java, Python, TypeScript/JavaScript, SQL  
 **Backend:** Hibernate/JPA, Spring Boot, Django/DRF, FastAPI, Node.js  
 **Frontend:** React, Next.js  
-**Data and analysis:** SQL (CTEs, window functions; PostgreSQL, MySQL, SQLite, DuckDB), Power BI (DAX), statistics (Cohen's kappa, bootstrap intervals, exact binomial tests)  
-**Tools:** Docker, Git, GitHub Actions, pytest
+**Data and analysis:** SQL (CTEs, window functions; PostgreSQL, MySQL, SQLite, DuckDB), Power BI (DAX), Excel (formula-driven reports), statistics (Cohen's kappa, bootstrap intervals, exact binomial tests)  
+**Tools:** Docker, Terraform, Git, GitHub Actions, pytest
 
 ## Contact
 
