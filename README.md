@@ -17,13 +17,13 @@ Tests whether an LLM judge can be trusted: agreement with humans, position bias 
 A security gateway between an AI agent and its MCP tool servers. It pins every tool's definition when it is approved, and if a server later changes a description to hide an instruction, toolgate hides the tool and blocks every call to it. The agent only ever holds decoy API keys, swapped for the real key on the one tool it belongs to, and a session that has read untrusted input, touched private data and is about to send data out is held for a person to approve. Each agent signs in with its own token and rules, people sign in with single sign-on, and stored keys can live in HashiCorp Vault and be rotated without downtime. An attack lab in CI replays real incidents: in strict mode toolgate catches all 29 attacks but also blocks 3 of 10 harmless sessions, adds about 1.5 ms per call (median, on a CI runner), and a load test reached about 3,000 calls a second. Spring Security (accounts, roles, OAuth 2.0 and SSO), Spring Data JPA, Flyway, PostgreSQL, Redis for sessions shared across instances, Vault Transit, JUnit 5 and Testcontainers. To see the idea without installing anything, [check an MCP tool for poisoning in your browser](https://aman-singh01.github.io/mcp-check.html).
 
 ### [Exploited or not](https://github.com/aman-singh01/exploited-or-not) · Python · [interactive results](https://aman-singh01.github.io/exploited-or-not/)
-Tests whether CVSS or EPSS better ranks the CVEs that CISA later lists as exploited, on three forecast dates with only the information available at the time. The analysis plan was written before any result. Acting on the top 5% by EPSS found 35% (26% to 45%) of the CVEs later added to the list, against 18% (13% to 24%) for CVSS; CVSS ranked the whole list better (AUC 0.76 against 0.65). EPSS faded to chance by June 2026, and only 22 to 44% of new listings could have been scored in advance. Metrics are checked against scikit-learn, with 14 tests and a CI job that reruns the study.
+Tests whether CVSS or EPSS better ranks the CVEs that CISA later lists as exploited, on three forecast dates with only the information available at the time. The analysis plan was written before any result. Pooling the Dec 2025 and Jun 2026 forecast dates, acting on the top 5% by EPSS found 35% (26% to 45%) of the CVEs later added to the list, against 18% (13% to 24%) for CVSS; CVSS ranked the whole list better (AUC 0.76 against 0.65). EPSS faded to chance by June 2026, and only 22 to 44% of new listings could have been scored in advance. Metrics are checked against scikit-learn, with 14 tests and a CI job that reruns the study.
 
 ### [NYC Flight Delays, 2013 against 2023](https://github.com/aman-singh01/nyc-flight-delays-sql) · [interactive dashboard](https://aman-singh01.github.io/nyc-flight-delays-sql/)
 SQL, Python and Power BI on 336,776 flights from 2013 and 435,352 from 2023. Delays build through the day, with the worst hour at 9 pm in 2013 and 11 pm in 2023, shown with 95% intervals. A delay-risk model fitted on 2013 is tested on 2023 and no longer predicts well at the extremes. [Explore it on the portfolio](https://aman-singh01.github.io/flights.html).
 
 ### [Khoj](https://github.com/aman-singh01/khoj-nepal-floods) · [live](https://khoj-nepal-floods.vercel.app)
-A missing-persons finder built for the 2026 Nepal floods, in Nepali and English: fuzzy name matching for spelling variants, PFIF interoperability with partner registries, a moderation page. On synthetic names, fixing candidate selection lifted top-10 recall of misspelt names from 69.5% to 81.7%. Next.js, TypeScript, PostgreSQL and Drizzle, with 174 unit and 40 browser tests in CI. The Nepali text is AI-assisted.
+A missing-persons finder built for the 2026 Nepal floods, in Nepali and English: fuzzy name matching for spelling variants, PFIF interoperability with partner registries, a moderation page. On synthetic names, fixing candidate selection lifted top-10 recall of misspelt names from 69.5% to 81.7%. Next.js, TypeScript, PostgreSQL and Drizzle, with 207 unit and 40 browser tests in CI. The Nepali text is AI-assisted.
 
 ### [India Flight Status](https://github.com/aman-singh01/india-flight-status) · [demo](https://india-flight-status.onrender.com)
 A live board of domestic flights over India from public ADS-B data, with route resolution and historical playback. On 16 hours of recorded tracks, 259 of 263 lost-on-approach arrivals stayed down and 28 of 29 takeoffs kept climbing. FastAPI, WebSockets, MapLibre, Docker and Prometheus. The demo runs on a free server, so the first load can take about 20 seconds.
@@ -36,9 +36,11 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 
 ## Open source
 
+<!-- career-hq:oss -->
 - **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
 - **Opik:** merged [#9841](https://github.com/comet-ml/opik/pull/9841), an SDK option to anonymize dictionary keys.
 - **lm-evaluation-harness (EleutherAI):** merged [#4675](https://github.com/EleutherAI/lm-evaluation-harness/pull/4675), a fix so `exact_match` with `ignore_punctuation` also strips Unicode punctuation.
+<!-- /career-hq:oss -->
 
 ## Also built
 
