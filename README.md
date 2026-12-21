@@ -38,6 +38,7 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 
 - **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
 - **Opik:** merged [#9841](https://github.com/comet-ml/opik/pull/9841), an SDK option to anonymize dictionary keys.
+- **lm-evaluation-harness (EleutherAI):** merged [#4675](https://github.com/EleutherAI/lm-evaluation-harness/pull/4675), a fix so `exact_match` with `ignore_punctuation` also strips Unicode punctuation.
 
 ## Also built
 
