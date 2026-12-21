@@ -1,6 +1,6 @@
 # Aman Singh Rajpoot
 
-**Backend and full-stack engineer (Java, Spring Boot, Python, FastAPI, PostgreSQL). I build services that hold up against real data and real attacks, and I test whether LLM judges and datasets can be trusted.**
+**Data analyst and backend engineer (Python, SQL, Java, Spring Boot, PostgreSQL). I test whether scores, models and datasets can be trusted, and I build services that hold up against real data and real attacks.**
 
 [Portfolio: case studies, interactive charts and writing](https://aman-singh01.github.io/)
 
@@ -10,11 +10,14 @@ I analyse data, test AI systems and build full-stack software with the same habi
 
 ## Selected work
 
+### [judgemeter](https://github.com/aman-singh01/judgemeter) · Python library on [PyPI](https://pypi.org/project/judgemeter/)
+Tests whether an LLM judge can be trusted: agreement with humans, position bias and self-consistency. On 3,355 MT-Bench expert votes, GPT-4 agreed with experts about as well as experts agree with each other (kappa 0.48 against 0.47), but 15.8% of its verdicts flipped when the answer order was swapped. On a second dataset, LLMBar, the flip rate was 7.2% for GPT-4 and 28.4% for PaLM 2, so it depends on the judge, the prompt and the data. No dependencies, a command line, a browser version and a GitHub Action.
+
 ### [toolgate](https://github.com/aman-singh01/toolgate) · Java 21, Spring Boot 3 · [case study](https://aman-singh01.github.io/toolgate.html) · [latest release](https://github.com/aman-singh01/toolgate/releases/latest)
 A security gateway between an AI agent and its MCP tool servers. It pins every tool's definition when it is approved, and if a server later changes a description to hide an instruction, toolgate hides the tool and blocks every call to it. The agent only ever holds decoy API keys, swapped for the real key on the one tool it belongs to, and a session that has read untrusted input, touched private data and is about to send data out is held for a person to approve. Each agent signs in with its own token and rules, people sign in with single sign-on, and stored keys can live in HashiCorp Vault and be rotated without downtime. An attack lab in CI replays real incidents: toolgate catches all 29 attacks and adds about 1.5 ms per call, at about 3,000 calls a second. Spring Security (accounts, roles, OAuth 2.0 and SSO), Spring Data JPA, Flyway, PostgreSQL, Redis for sessions shared across instances, Vault Transit, JUnit 5 and Testcontainers. To see the idea without installing anything, [check an MCP tool for poisoning in your browser](https://aman-singh01.github.io/mcp-check.html).
 
-### [judgemeter](https://github.com/aman-singh01/judgemeter) · Python library on [PyPI](https://pypi.org/project/judgemeter/)
-Tests whether an LLM judge can be trusted: agreement with humans, position bias and self-consistency. On 3,355 MT-Bench expert votes, GPT-4 agreed with experts about as well as experts agree with each other (kappa 0.48 against 0.47), but 15.8% of its verdicts flipped when the answer order was swapped. On a second dataset, LLMBar, the flip rate was 7.2% for GPT-4 and 28.4% for PaLM 2, so it depends on the judge, the prompt and the data. No dependencies, a command line, a browser version and a GitHub Action.
+### [Exploited or not](https://github.com/aman-singh01/exploited-or-not) · Python · [interactive results](https://aman-singh01.github.io/exploited-or-not/)
+Tests whether CVSS or EPSS better ranks the CVEs that CISA later lists as exploited, on three forecast dates with only the information available at the time. The analysis plan was written before any result. Acting on the top 5% by EPSS found 35% (26% to 45%) of the CVEs later added to the list, against 18% (13% to 24%) for CVSS; CVSS ranked the whole list better (AUC 0.76 against 0.65). EPSS faded to chance by June 2026, and only 22 to 44% of new listings could have been scored in advance. Metrics are checked against scikit-learn, with 14 tests and a CI job that reruns the study.
 
 ### [NYC Flight Delays, 2013 against 2023](https://github.com/aman-singh01/nyc-flight-delays-sql) · [interactive dashboard](https://aman-singh01.github.io/nyc-flight-delays-sql/)
 SQL, Python and Power BI on 336,776 flights from 2013 and 435,352 from 2023. Delays build through the day, with the worst hour at 9 pm in 2013 and 11 pm in 2023, shown with 95% intervals. A delay-risk model fitted on 2013 is tested on 2023 and no longer predicts well at the extremes. [Explore it on the portfolio](https://aman-singh01.github.io/flights.html).
@@ -34,6 +37,7 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 ## Open source
 
 - **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
+- **Opik:** merged [#9841](https://github.com/comet-ml/opik/pull/9841), an SDK option to anonymize dictionary keys.
 
 ## Also built
 
