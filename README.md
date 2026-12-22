@@ -1,8 +1,8 @@
-# Aman Singh Rajpoot
+<p align="center"><img src="assets/banner.svg" alt="Aman Singh Rajpoot: data analysis and backend engineering" width="100%"></p>
 
 **Data analyst and backend engineer (Python, SQL, Java, Spring Boot, PostgreSQL). I test whether scores, models and datasets can be trusted, and I build services that hold up against real data and real attacks.**
 
-[Portfolio: case studies, interactive charts and writing](https://aman-singh01.github.io/) | [Match a job description to my work](https://aman-singh01.github.io/match.html)
+<p align="center"><a href="https://aman-singh01.github.io/"><img src="assets/portfolio.svg" alt="Portfolio" height="44"></a> <a href="https://aman-singh01.github.io/match.html"><img src="assets/job-match.svg" alt="Try AI job match" height="44"></a> <a href="https://linkedin.com/in/aman-singh-48247618a"><img src="assets/linkedin.svg" alt="LinkedIn" height="44"></a></p>
 
 I analyse data, test AI systems and build full-stack software with the same habits: real data, stated limits and tests. I spent a year auditing LLM outputs at an enterprise account, and I like checking whether systems, models and datasets can be trusted, then shipping software that works end to end.
 
