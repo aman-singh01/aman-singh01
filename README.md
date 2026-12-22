@@ -16,6 +16,9 @@ A security gateway between an AI agent and its MCP tool servers. It pins every t
 ### [judgemeter](https://github.com/aman-singh01/judgemeter) · Python library on [PyPI](https://pypi.org/project/judgemeter/)
 Tests whether an LLM judge can be trusted: agreement with humans, position bias and self-consistency. On 3,355 MT-Bench expert votes, GPT-4 agreed with experts about as well as experts agree with each other (kappa 0.48 against 0.47), but 15.8% of its verdicts flipped when the answer order was swapped. On a second dataset, LLMBar, the flip rate was 7.2% for GPT-4 and 28.4% for PaLM 2, so it depends on the judge, the prompt and the data. No dependencies, a command line, a browser version and a GitHub Action.
 
+### [askdocs](https://github.com/aman-singh01/askdocs) · [live](https://askdocs.singhaman232001.workers.dev)
+Cited answers from a project's documentation, with a view of which passages the search read and which the answer used. Embedding search put the right section in the top five for 38 of 40 test questions, against 29 for keyword search. A cited answer can still be wrong, and the README lists the known failures. Cloudflare Workers AI, Vectorize, Hono and React.
+
 ### [NYC Flight Delays, 2013 against 2023](https://github.com/aman-singh01/nyc-flight-delays-sql) · [interactive dashboard](https://aman-singh01.github.io/nyc-flight-delays-sql/)
 SQL, Python and Power BI on 336,776 flights from 2013 and 435,352 from 2023. Delays build through the day, with the worst hour at 9 pm in 2013 and 11 pm in 2023, shown with 95% intervals. A delay-risk model fitted on 2013 is tested on 2023 and no longer predicts well at the extremes. [Explore it on the portfolio](https://aman-singh01.github.io/flights.html).
 
@@ -34,6 +37,8 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 ## Open source
 
 - **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
+- **Opik:** merged [#9841](https://github.com/comet-ml/opik/pull/9841), an SDK option to anonymize dictionary keys.
+- **lm-evaluation-harness:** merged [#4675](https://github.com/EleutherAI/lm-evaluation-harness/pull/4675), so `exact_match` strips Unicode punctuation, not only ASCII.
 
 ## Also built
 
