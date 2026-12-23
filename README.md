@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://aman-singh01.github.io/"><img src="assets/portfolio.svg" alt="Portfolio" height="44"></a> <a href="https://aman-singh01.github.io/match.html"><img src="assets/job-match.svg" alt="Try AI job match" height="44"></a> <a href="https://linkedin.com/in/aman-singh-48247618a"><img src="assets/linkedin.svg" alt="LinkedIn" height="44"></a></p>
 
-I analyse data, test AI systems and build full-stack software with the same habits: real data, stated limits and tests. I spent a year auditing LLM outputs at an enterprise account, and I like checking whether systems, models and datasets can be trusted, then shipping software that works end to end.
+I analyse data, test AI systems and build full-stack software with the same habits: real data, stated limits and tests. I spent 10 months auditing LLM outputs at an enterprise account, and I like checking whether systems, models and datasets can be trusted, then shipping software that works end to end.
 
 <p align="center"><img src="https://raw.githubusercontent.com/aman-singh01/judgemeter/main/examples/mt_bench/mtbench_chart.png" alt="GPT-4 agrees with experts about as well as experts agree with each other, yet about one verdict in six changes when the answer order is swapped" width="760"></p>
 
