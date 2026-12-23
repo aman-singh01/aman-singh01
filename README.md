@@ -47,7 +47,7 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 
 ## Also built
 
-- **IPO management system** (internship, Bluestock Fintech): sole developer; Django REST, PostgreSQL, role-based access control.
+- **IPO management system** (internship, Bluestock Fintech): worked on the Django REST and PostgreSQL backend: JWT login, password reset by email and an admin dashboard for IPO listings.
 - More full-stack, backend and cloud projects (a geofencing alert system in Go and PostGIS, an event-driven AWS compliance project with Terraform) are in private repositories; happy to walk through them.
 
 ## Stack
