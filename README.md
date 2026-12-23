@@ -42,6 +42,7 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 
 ## Also built
 
+- **[numtie](https://github.com/aman-singh01/numtie):** fails a build when a figure in a Word or PowerPoint file no longer matches its Excel cell; command line and GitHub Action, Python, 46 tests.
 - **IPO management system** (internship, Bluestock Fintech): sole developer; Django REST, PostgreSQL, role-based access control.
 - More full-stack, backend and cloud projects (a geofencing alert system in Go and PostGIS, an event-driven AWS compliance project with Terraform) are in private repositories; happy to walk through them.
 
