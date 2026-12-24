@@ -10,6 +10,9 @@ I analyse data, test AI systems and build full-stack software with the same habi
 
 ## Selected work
 
+### [ClaimSaathi](https://github.com/aman-singh01/claimsaathi) · Java 21, Spring Boot, React · [live demo](https://claimsaathi-k5fj.onrender.com)
+Checks a hospital bill and the insurer's letter against the health insurance policy, marks the clause behind each wrong cut and drafts the appeal letter. In the sample claim it finds Rs. 28,500 cut wrongly. A local language model only reads the documents; plain Java rules decide every amount. PostgreSQL with pgvector for policy search, OCR for scans, 96 backend tests in CI. Tried only on synthetic claims. The public demo runs the sample claim; uploads and AI reading need a local run, and the first load can take a few minutes on a free server.
+
 ### [judgemeter](https://github.com/aman-singh01/judgemeter) · Python library on [PyPI](https://pypi.org/project/judgemeter/)
 Tests whether an LLM judge can be trusted: agreement with humans, position bias and self-consistency. On 3,355 MT-Bench expert votes, GPT-4 agreed with experts about as well as experts agree with each other (kappa 0.48 against 0.47), but 15.8% of its verdicts flipped when the answer order was swapped. On a second dataset, LLMBar, the flip rate was 7.2% for GPT-4 and 28.4% for PaLM 2, so it depends on the judge, the prompt and the data. No dependencies, a command line, a browser version and a GitHub Action.
 
@@ -47,8 +50,8 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 
 ## Also built
 
-- **IPO management system** (internship, Bluestock Fintech): worked on the Django REST and PostgreSQL backend: JWT login, password reset by email and an admin dashboard for IPO listings.
-  - **[ClaimSaathi](https://github.com/aman-singh01/claimsaathi)** · [live demo](https://claimsaathi-k5fj.onrender.com) (my own later project, December 2026, not Bluestock work): checks a health insurance claim against the policy, marks the clause behind each wrong cut and drafts the appeal letter. Java 21, Spring Boot, React and PostgreSQL. The demo uses an invented claim; reading documents with AI needs a local run. It runs on a free server, so the first load can take a few minutes.
+- **bluestock.in** (internship, Bluestock Fintech, August to November 2025): worked mainly on the backend of a live site with 20 financial calculators, a stock screener and a market page.
+  - **[ClaimSaathi](https://github.com/aman-singh01/claimsaathi)** · [live demo](https://claimsaathi-k5fj.onrender.com) (my own project after the internship, December 2026): checks a health insurance claim for wrongful cuts and drafts the appeal.
 - More full-stack, backend and cloud projects (a geofencing alert system in Go and PostGIS, an event-driven AWS compliance project with Terraform) are in private repositories; happy to walk through them.
 
 ## Stack
