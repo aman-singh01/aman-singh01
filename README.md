@@ -50,8 +50,8 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 
 ## Also built
 
-- **Bluestock Fintech** (software engineering intern)
-  - **IPO Web Application & REST API:** set up the Django project and PostgreSQL database in a six-person team; built the REST API, JWT login, an admin panel to manage IPO listings and the web pages that show them.
+- **Bluestock Fintech** (software engineering intern, September to October 2025)
+  - **IPO Web Application & REST API:** as the sole developer, set up the Django project and PostgreSQL database; built the REST API, JWT login, an admin panel to manage IPO listings and the web pages that show them.
   - **[ClaimSaathi](https://github.com/aman-singh01/claimsaathi)** · [live demo](https://claimsaathi-k5fj.onrender.com) (independent project): checks a health insurance claim for wrongful cuts and drafts the appeal.
 - More full-stack, backend and cloud projects (a geofencing alert system in Go and PostGIS, an event-driven AWS compliance project with Terraform) are in private repositories; happy to walk through them.
 
