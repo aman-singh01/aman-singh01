@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Aman Singh Rajpoot, data analysis and backend engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Aman Singh Rajpoot: I turn data into decisions and build backend systems">
 <style>
 text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#e3ebe7}
 .h{font-size:58px;font-weight:700}.g{fill:url(#g)}.m{font-size:22px;fill:#9aa8a2}.n{font-size:50px;font-weight:700}.s{font-size:18px;fill:#9aa8a2}
@@ -17,8 +17,8 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#e3ebe7}
 </defs>
 <g clip-path="url(#k)"><rect width="1200" height="430" fill="#0f1715"/>
 <ellipse class="a" cx="950" cy="90" rx="380" ry="230" fill="url(#t)"/><ellipse class="b" cx="1080" cy="260" rx="330" ry="220" fill="url(#p)"/>
-<g class="c"><text x="60" y="66" class="m">Aman Singh Rajpoot</text><text x="60" y="140" class="h">Data analysis and <tspan class="g">backend engineering.</tspan></text>
-<text x="60" y="190" class="m">Python · SQL · Java · Spring Boot · PostgreSQL</text></g>
+<g class="c"><text x="60" y="66" class="m">Aman Singh Rajpoot</text><text x="60" y="140" class="h" style="font-size:40px">I turn data into decisions and <tspan class="g">build backend systems.</tspan></text>
+<text x="60" y="190" class="m">Data analyst, data scientist, backend developer · SQL, Python, Power BI, Java, Spring Boot</text></g>
 <g class="c" style="animation-delay:0.2s"><rect x="60" y="245" width="346" height="160" rx="14" fill="#16221f" stroke="#27322f"/><rect x="80" y="245" width="306" height="4" rx="2" fill="#5fd0c3"/><text x="84" y="313" class="n">3</text><text x="84" y="343" class="s">merged fixes in open-source</text><text x="84" y="366" class="s">AI evaluation tools</text></g>
 <g class="c" style="animation-delay:0.4s"><rect x="427" y="245" width="346" height="160" rx="14" fill="#16221f" stroke="#27322f"/><rect x="447" y="245" width="306" height="4" rx="2" fill="#ff7ea0"/><text x="451" y="313" class="n">15.8%</text><text x="451" y="343" class="s">of 2,400 GPT-4 verdicts flipped</text><text x="451" y="366" class="s">when answer order was swapped</text></g>
 <g class="c" style="animation-delay:0.6s"><rect x="794" y="245" width="346" height="160" rx="14" fill="#16221f" stroke="#27322f"/><rect x="814" y="245" width="306" height="4" rx="2" fill="#5fd0c3"/><text x="818" y="313" class="n">29/29</text><text x="818" y="343" class="s">attacks caught by toolgate in strict</text><text x="818" y="366" class="s">mode, which also blocked</text><text x="818" y="389" class="s">3 of 10 harmless sessions</text></g>
