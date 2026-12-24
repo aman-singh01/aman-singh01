@@ -48,6 +48,7 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 ## Also built
 
 - **IPO management system** (internship, Bluestock Fintech): worked on the Django REST and PostgreSQL backend: JWT login, password reset by email and an admin dashboard for IPO listings.
+  - **[ClaimSaathi](https://github.com/aman-singh01/claimsaathi)** · [live demo](https://claimsaathi-k5fj.onrender.com) (my own later project, December 2026, not Bluestock work): checks a health insurance claim against the policy, marks the clause behind each wrong cut and drafts the appeal letter. Java 21, Spring Boot, React and PostgreSQL. The demo uses an invented claim; reading documents with AI needs a local run. It runs on a free server, so the first load can take a few minutes.
 - More full-stack, backend and cloud projects (a geofencing alert system in Go and PostGIS, an event-driven AWS compliance project with Terraform) are in private repositories; happy to walk through them.
 
 ## Stack
