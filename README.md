@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Aman Singh Rajpoot: I turn data into decisions and build backend systems" width="100%"></p>
 
-**I turn data into decisions and build backend systems. Data analyst, data scientist and backend developer (SQL, Python, Power BI, Java, Spring Boot).**
+**Software Engineer | Backend & AI Systems | Python, Java, Spring Boot | LLM Evaluation | Merged PRs in Angular (Google), Prowler, DeepEval**
 
 <p align="center"><a href="https://aman-singh01.github.io/"><img src="assets/portfolio.svg" alt="Portfolio" height="44"></a> <a href="https://aman-singh01.github.io/match.html"><img src="assets/job-match.svg" alt="Try AI job match" height="44"></a> <a href="https://linkedin.com/in/aman-singh-48247618a"><img src="assets/linkedin.svg" alt="LinkedIn" height="44"></a></p>
 
@@ -46,9 +46,12 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 ## Open source
 
 <!-- career-hq:oss -->
+- **Angular (Google):** merged [#72725](https://github.com/angular/angular/pull/72725), a fix for the phone layout of the documentation site, angular.dev.
+- **Prowler (cloud security):** merged [#13891](https://github.com/prowler-cloud/prowler/pull/13891), a fix for a crash that hid the results of AWS public-access checks when a policy held its only rule as a single object.
 - **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
 - **Opik:** merged [#9841](https://github.com/comet-ml/opik/pull/9841), an SDK option to anonymize dictionary keys.
 - **lm-evaluation-harness (EleutherAI):** merged [#4675](https://github.com/EleutherAI/lm-evaluation-harness/pull/4675), a fix so `exact_match` with `ignore_punctuation` also strips Unicode punctuation.
+- **AgentReleaseGate:** merged [#55](https://github.com/SyedTashfin/AgentReleaseGate/pull/55) and [#78](https://github.com/SyedTashfin/AgentReleaseGate/pull/78), page checks for AI systems that answer from documents.
 <!-- /career-hq:oss -->
 
 ## Also built
