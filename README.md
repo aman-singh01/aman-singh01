@@ -48,10 +48,11 @@ Two companions to the flight-delay analysis. `flight-delay-api` is a serverless 
 <!-- career-hq:oss -->
 - **Angular (Google):** merged [#72725](https://github.com/angular/angular/pull/72725), a fix for the phone layout of the documentation site, angular.dev.
 - **Prowler (cloud security):** merged [#13891](https://github.com/prowler-cloud/prowler/pull/13891), a fix for a crash that hid the results of AWS public-access checks when a policy held its only rule as a single object.
+- **DefectDojo (security findings management):** merged [#17334](https://github.com/DefectDojo/django-DefectDojo/pull/17334), a fix so GitLab web scan reports import even when optional fields are missing.
 - **DeepEval:** merged [#3804](https://github.com/confident-ai/deepeval/pull/3804), a fix so three evaluation metrics accept retrieval context data.
 - **Opik:** merged [#9841](https://github.com/comet-ml/opik/pull/9841), an SDK option to anonymize dictionary keys.
 - **lm-evaluation-harness (EleutherAI):** merged [#4675](https://github.com/EleutherAI/lm-evaluation-harness/pull/4675), a fix so `exact_match` with `ignore_punctuation` also strips Unicode punctuation.
-- **AgentReleaseGate:** merged [#55](https://github.com/SyedTashfin/AgentReleaseGate/pull/55) and [#78](https://github.com/SyedTashfin/AgentReleaseGate/pull/78), page checks for AI systems that answer from documents.
+- **AgentPrecheck:** merged [#55](https://github.com/SyedTashfin/AgentPrecheck/pull/55) and [#78](https://github.com/SyedTashfin/AgentPrecheck/pull/78), page checks for AI systems that answer from documents.
 <!-- /career-hq:oss -->
 
 ## Also built
