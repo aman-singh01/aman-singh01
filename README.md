@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Aman Singh Rajpoot: I build backend systems and test if AI can be trusted" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 540px)" srcset="assets/banner-phone.svg"><img src="assets/banner.svg" alt="Aman Singh Rajpoot: I build backend systems and test if AI can be trusted" width="100%"></picture></p>
 
 **Software Engineer | Backend & AI Systems | Python, Java, Spring Boot | LLM Evaluation | Merged PRs in Angular (Google), Prowler, DeepEval**
 
